@@ -1,4 +1,4 @@
-# Manual Homing
+### Manual Homing
 A first manual home position calibration of all axes needs to be performed before the automatic homing can be used. This is also true if there was a power outage or the hand-held terminal was used to control the feedthrough motors. 
 
 1. Start encoder control in terminal mode such that it displays positions in counts. See known zero position in the below table.
@@ -22,3 +22,7 @@ Rotary Axis:
 | --------------------- | ----------------------------- | --------------- |
 | Upstream              | I2 / S2 (used for homing)     | I1 / S1         |
 | Downstream            | ? (used for homing)    | ?    |                 |
+
+### Automatic Homing
+
+The automatic homing procedure is based on the homing command of the motor controller. One of the two limit switches is set as a home switch (so far alway S2) then the homing command is issued to the motor controller, initiating a slew at maximum velocity in the minus direction until the home switch is hit followed by a creep at minimum velocity in the plus direction until the home switch is released. This procedure guarantees a repeatable start position.
