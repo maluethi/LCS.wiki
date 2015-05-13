@@ -11,10 +11,14 @@ A first manual home position calibration of all axes needs to be performed befor
 
 Linear Axis:
 
-| Laser System Position | Upper Limit                  | Lower Limit |
-| --------------------- | ---------------------------- | ----------- |
-| Upstream              | I2 / S2 (used for homing)    | I1 / S1     |
-| Downstream            | ? (used for homing)    | ?    |            |
+| Parameter                       | Upstream                            | Downstream                       |
+| ----------------------------| --------------------------------------- | -------------------------------- |
+| LINEARAXIS                  | 1                                       |                                  |
+| Upper Limit Switch          | I2 / S2                                 |                                  |
+| Upper Limit Switch Position | Encoder: 0007368572 / Motor: 0          |                                  |
+| Lower Limit Switch          | I1 / S1                                 |                                  |
+| Lower Limit Switch Position | Encoder:  / Motor: 0          |                                  |
+
 
 Rotary Axis:
 
