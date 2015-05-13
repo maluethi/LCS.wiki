@@ -26,3 +26,7 @@ Rotary Axis:
 ### Automatic Homing
 
 The automatic homing procedure is based on the homing command of the motor controller. One of the two limit switches is set as a home switch (so far alway S2) then the homing command is issued to the motor controller, initiating a slew at maximum velocity in the minus direction until the home switch is hit followed by a creep at minimum velocity in the plus direction until the home switch is released. This procedure guarantees a repeatable start position.
+The function is surrounded by safety checks:
+
+1. Was a manual homing performed
+2. During homing the position is monitored and the movement is aborted if the position deviates to far into the minus direction from the manually set 0 position.
