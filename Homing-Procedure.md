@@ -1,0 +1,8 @@
+A first home position calibration of all axes needs to be performed before the automatic homing can be used. This is also true if there was a power outage or the hand-held terminal was used to control the feedthrough motors. The best procedure to perform this manual homing is:
+
+1. Start encoder control in terminal mode such that it displays positions in counts. See known zero position in the below table.
+2. Open python in interactive mode including FeedthroughMotorControls.py (e.g. `bpython -i FeedthroughMotorControls.py`). Check if Axis Parameters are set correctly, meaning is `ROTARYAXIS` and `LINEARAXIS` defined correctly in the file.
+3. Initialize COM Port to motor controller: `initFeedtrough(COMPORT)`
+4. Initialize Axis with either: `initLinearAxis()` or `initRotaryAxis()`
+5. Start moving in small steps in the negative direction: `moveVertical(ONETURN/4)` or `moveHorizontal(ONETURN/4)`
+6. One can check the end limit switches with the following command: `ReadParameter(AXIS,"IX")` where X = 1,2 and AXIS = LINEARAXIS or ROTARYAXIS. 0 means switch is inactive, 1 means switch is active.
