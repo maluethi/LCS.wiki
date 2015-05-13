@@ -3,6 +3,6 @@
 ### Laser Controls
 
 ### Motor Controls
-Homing Procedures
+[Homing Procedure](https://github.com/maluethi/LCS/wiki/Homing-Procedure)
 
 ### Data Assembler
