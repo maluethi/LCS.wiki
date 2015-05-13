@@ -1,1 +1,8 @@
-Welcome to the LCS wiki!
+### Run Control
+
+### Laser Controls
+
+### Motor Controls
+Homing Procedures
+
+### Data Assembler
