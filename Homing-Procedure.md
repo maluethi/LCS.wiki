@@ -1,4 +1,5 @@
-A first manual home position calibration of all axes needs to be performed before the automatic homing can be used. This is also true if there was a power outage or the hand-held terminal was used to control the feedthrough motors. The procedure to perform this manual homing is:
+# Manual Homing
+A first manual home position calibration of all axes needs to be performed before the automatic homing can be used. This is also true if there was a power outage or the hand-held terminal was used to control the feedthrough motors. 
 
 1. Start encoder control in terminal mode such that it displays positions in counts. See known zero position in the below table.
 2. Open python in interactive mode including FeedthroughMotorControls.py (e.g. `bpython -i FeedthroughMotorControls.py`). Check if Axis Parameters are set correctly, meaning is `ROTARYAXIS` and `LINEARAXIS` defined correctly in the file.
@@ -9,6 +10,15 @@ A first manual home position calibration of all axes needs to be performed befor
 7. If the end switch is reached, one sets this position as the zero position (no need to be very accurate) with the following command: `SetParameter(AXIS,"C1",0)`. Additionally one sets the user register to 1 with `SetParameter(AXIS,"R?",1)`, this register will be checked by the automatic homing algorithm.
 
 Linear Axis:
-| Laser System | Upper Limit | Lower Limit |
-|--------------|-------------|-------------|
-| Upstream     | Upper Limit | Lower Limit |
+
+| Laser System Position | Upper Limit                  | Lower Limit |
+| --------------------- | ---------------------------- | ----------- |
+| Upstream              | I2 / S2 (used for homing)    | I1 / S1     |
+| Downstream            | ? (used for homing)    | ?    |            |
+
+Rotary Axis:
+
+| Laser System Position | Counter-clockwise Limit       | Clockwise Limit |
+| --------------------- | ----------------------------- | --------------- |
+| Upstream              | I2 / S2 (used for homing)     | I1 / S1         |
+| Downstream            | ? (used for homing)    | ?    |                 |
