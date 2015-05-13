@@ -11,21 +11,25 @@ A first manual home position calibration of all axes needs to be performed befor
 
 Linear Axis:
 
-| Parameter                       | Upstream                            | Downstream                       |
+| Parameter                   | Upstream                                | Downstream                       |
 | ----------------------------| --------------------------------------- | -------------------------------- |
 | LINEARAXIS                  | 1                                       |                                  |
 | Upper Limit Switch          | I2 / S2                                 |                                  |
 | Upper Limit Switch Position | Encoder: 0007368572 / Motor: 0          |                                  |
 | Lower Limit Switch          | I1 / S1                                 |                                  |
-| Lower Limit Switch Position | Encoder:  / Motor: 0          |                                  |
+| Lower Limit Switch Position | Encoder: 0015832471 / Motor: 1708267    |                                  |
 
-
+0015832471
 Rotary Axis:
 
-| Laser System Position | Counter-clockwise Limit       | Clockwise Limit |
-| --------------------- | ----------------------------- | --------------- |
-| Upstream              | I2 / S2 (used for homing)     | I1 / S1         |
-| Downstream            | ? (used for homing)    | ?    |                 |
+
+| Parameter                       | Upstream                            | Downstream                       |
+| ----------------------------| --------------------------------------- | -------------------------------- |
+| ROTARYAXIS                  | 2                                       |                                  |
+| Clockwise Limit Switch      | I2 / S2                                 |                                  |
+| Clockwise Limit Position    | E:  / M: 0          |                                  |
+| CClockwise Limit Switch     | I1 / S1                                 |                               |
+| CClockwise Limit Position   | E:  / M: 0          |                                  |
 
 ### Automatic Homing
 
