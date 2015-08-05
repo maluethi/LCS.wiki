@@ -11,15 +11,15 @@ A first manual home position calibration of all axes needs to be performed befor
 
 Linear Axis:
 
-| Parameter                   | Upstream                                | Downstream                       |
+| Parameter                   | Downstream                              | Upstream                         |
 | ----------------------------| --------------------------------------- | -------------------------------- |
-| LINEARAXIS                  | 1                                       |                                  |
-| Upper Limit Switch          | I2 / S2                                 |                                  |
-| Upper Limit Switch Position | Encoder: 0007368572 / Motor: 0          |                                  |
-| Lower Limit Switch          | I1 / S1                                 |                                  |
-| Lower Limit Switch Position | Encoder: 0015832471 / Motor: 1708267    |                                  |
+| LINEARAXIS                  | 1                                       | 2                                |
+| Upper Limit Switch          | I2 / S2                                 | I2 / S2                          |
+| Upper Limit Switch Position | Encoder: 0007368572 / Motor: 0          | Encoder: 0007396810 / Motor: 0   |
+| Lower Limit Switch          | I1 / S1                                 | I1 / S1                          |
+| Lower Limit Switch Position | Encoder: 0015832471 / Motor: 1708267    | Enc: 001585296 / Motor: 1705951  |
 
-0015832471
+
 Rotary Axis:
 
 
