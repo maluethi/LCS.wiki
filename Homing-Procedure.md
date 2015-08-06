@@ -11,7 +11,7 @@ A first manual home position calibration of all axes needs to be performed befor
 
 Linear Axis:
 
-| Parameter                   | Downstream                              | Upstream                         |
+| Parameter                   | Downstream  (lasertwo)                  | Upstream (laserone)              |
 | ----------------------------| --------------------------------------- | -------------------------------- |
 | LINEARAXIS                  | 1                                       | 2                                |
 | Upper Limit Switch          | I2 / S2                                 | I2 / S2                          |
