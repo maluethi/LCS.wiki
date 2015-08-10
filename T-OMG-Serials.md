@@ -9,8 +9,8 @@ Laser 2:
 
 Laser 1:
 * Box
- * Device 1: 111
- * Device 2: 112
+ * Device 1: 111: Vertical
+ * Device 2: 112: Horizontal
 * Feedthrough
  * Device 1: 121
  * Device 2: 122
