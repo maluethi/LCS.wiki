@@ -39,6 +39,8 @@ The function is surrounded by two safety checks:
 1. Was a manual homing performed
 2. During homing the position is monitored and the movement is aborted if the position deviates to far into the minus direction from the manually set 0 position.
 
+### Linear Encoder :
+positive direction --> moving down
 
-##Rotary encoder:
+## Rotary encoder:
 measurement: 200000 steps = 14.04deg
