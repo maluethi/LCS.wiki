@@ -28,7 +28,7 @@ Rotary Axis:
 | ROTARYAXIS                  | 2                                       | 1                                |
 | Clockwise Limit Switch      | I2 / S2                                 | I2 / S2                          |
 | Clockwise Limit Position    | E:   / M: 0                             | E: 118.098 / M: 0                |
-| CClockwise Limit Switch     | I1 / S1                                 | I2 / S2                          |
+| CClockwise Limit Switch     | I1 / S1                                 | I1 / S1                          |
 | CClockwise Limit Position   | E:  / M: 0                              | E: -56.015999 / M: 620462        |
 
 ### Automatic Homing
