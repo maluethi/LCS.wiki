@@ -15,7 +15,7 @@ Linear Axis:
 | ----------------------------| --------------------------------------- | -------------------------------- |
 | LINEARAXIS                  | 1                                       | 2                                |
 | Upper Limit Switch          | I2 / S2                                 | I2 / S2                          |
-| Upper Limit Switch Position | Encoder: 0007368572 / Motor: 0          | Encoder: 0007396810 / Motor: 118.098   |
+| Upper Limit Switch Position | Encoder: 0007368572 / Motor: 0          | Encoder: 0007396810 / Motor:     |
 | Lower Limit Switch          | I1 / S1                                 | I1 / S1                          |
 | Lower Limit Switch Position | Encoder: 0015832471 / Motor: 1708267    | Enc: 001585296 / Motor: 1705951  |
 
@@ -25,11 +25,11 @@ Rotary Axis:
 
 | Parameter                       | Upstream                            | Downstream                       |
 | ----------------------------| --------------------------------------- | -------------------------------- |
-| ROTARYAXIS                  | 2                                       |                                  |
-| Clockwise Limit Switch      | I2 / S2                                 |                                  |
-| Clockwise Limit Position    | E:  / M: 0          |                                  |
-| CClockwise Limit Switch     | I1 / S1                                 |                               |
-| CClockwise Limit Position   | E:  / M: 0          |                                  |
+| ROTARYAXIS                  | 2                                       | 1                                |
+| Clockwise Limit Switch      | I2 / S2                                 | I2 / S2                          |
+| Clockwise Limit Position    | E:   / M: 0                             | E: 118.098 / M: 0                |
+| CClockwise Limit Switch     | I1 / S1                                 | I2 / S2                          |
+| CClockwise Limit Position   | E:  / M: 0                              | E: -56.015999 / M: 620462        |
 
 ### Automatic Homing
 
