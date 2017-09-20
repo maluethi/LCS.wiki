@@ -6,8 +6,8 @@ A first manual home position calibration of all axes needs to be performed befor
 3. Initialize COM Port to motor controller: `initFeedtrough(COMPORT)`
 4. Initialize Axis with either: `initLinearAxis()` or `initRotaryAxis()`
 5. Start moving in small steps in the negative direction: `moveVertical(ONETURN/4)` or `moveHorizontal(ONETURN/4)`
-6. One can check the end limit switches with the following command: `ReadParameter(AXIS,"IX")` where X = 1,2 and AXIS = LINEARAXIS or ROTARYAXIS. 0 means switch is inactive, 1 means switch is active.
-7. If the end switch is reached, one sets this position as the zero position (no need to be very accurate) with the following command: `SetParameter(AXIS,"C1",0)`. Additionally one sets the user register to 1 with `SetParameter(AXIS,"R?",1)`, this register will be checked by the automatic homing algorithm.
+6. One can check the end limit switches with the following command: `MOTOR.getParameter("IX")` where X = 1,2 and AXIS = LINEARAXIS or ROTARYAXIS. 0 means switch is inactive, 1 means switch is active.
+7. If the end switch is reached, one sets this position as the zero position (no need to be very accurate) with the following command: `MOTOR.setParameter("C1",0)`. Additionally one sets the user register R1 to 1 with `MOTOR.setParameter("R1",1)`, this register will be checked by the automatic homing algorithm.
 
 Linear Axis:
 
